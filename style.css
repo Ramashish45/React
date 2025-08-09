@@ -1,0 +1,35 @@
+section{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 4rem;
+    align-items: center;
+}
+section {
+    background: #333;
+    color: #fff;
+    padding: 40px;
+}
+.basket-1 {
+    background: #000;
+    padding: 40px;
+    border-radius: 50%;
+}
+.basket-2 {
+    background: #000;
+    padding: 40px;
+    border-radius: 50%;
+}
+button {
+    background-color: #ccc;
+    outline: none;
+    border: none;
+    padding: 20px;
+    border-radius: 50%;
+    transition: 1s ease;
+}
+button img{
+    max-width: 20px;
+    margin: 0 auto;
+}
